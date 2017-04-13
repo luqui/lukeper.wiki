@@ -10,6 +10,7 @@ I'm thinking about the different possibilities for the design of multiple inputs
   * The send dials *primarily* affect the active inputs (maybe set up so that sends 1-6 are for voice and 7-8 are for keys or smth).  Loops are recorded post-fx.
   * Or possibly loops are recorded pre-fx but the send configuration is saved to the track (loop?) when recording is done, and then there is some mode to mess with things post-hoc. 
     * What happens if I record a clip into a track with existing fx config?  Does it wipe it out?  Are effects per-clip (that seems like overkill and a pain to manage)?
+  * In the case above of sends 1-6 for vocal and 7-8 for keys, what happens when I crank send 1 on a keys loop?  It probably shouldn't affect it, if we're trying to be consistent.  But that means loops are multi-track (or keep track of which track they come from).
 * Looper only
   * The input is never sent to the sends or the output -- the host is responsible for that.
   * Effects are only applied to an existing loop.  More like lay-down then tweak.  Effect control for the mains would have to be programmed separately. Yuck.
